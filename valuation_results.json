@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:34:02.354215",
+  "generated_at": "2026-12-25T18:35:01.817106",
   "results": [
     {
       "symbol": "NVDA",
@@ -33,24 +33,24 @@
         ],
         "consensus_5y_growth_estimate": 0.1
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "TSM",
       "sector": "Semiconductors",
       "company_name": "Taiwan Semiconductor Manufactur",
-      "current_price": 348.84,
+      "current_price": 348.11,
       "shares_outstanding": 5186472994,
-      "market_cap": 1809249206272,
-      "dcf_fair_value": 248.06,
-      "dcf_upside": -28.89,
+      "market_cap": 1805463060480,
+      "dcf_fair_value": 248.05,
+      "dcf_upside": -28.74,
       "street_mean_target": 592.09,
-      "street_upside": 69.73,
+      "street_upside": 70.09,
       "street_median_target": 560.0,
       "street_low_target": 440.0,
       "street_high_target": 1000.0,
-      "blended_fair_value": 420.08,
-      "blended_upside": 20.42,
+      "blended_fair_value": 420.07,
+      "blended_upside": 20.67,
       "verdict": "UNDERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -67,7 +67,7 @@
         ],
         "consensus_5y_growth_estimate": 0.1
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "AVGO",
@@ -101,7 +101,7 @@
         ],
         "consensus_5y_growth_estimate": 0.1
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "ASML",
@@ -110,15 +110,15 @@
       "current_price": 1344.54,
       "shares_outstanding": 385417742,
       "market_cap": 518209568768,
-      "dcf_fair_value": 868.16,
-      "dcf_upside": -35.43,
-      "street_mean_target": 1971.25,
-      "street_upside": 46.61,
-      "street_median_target": 2061.98,
-      "street_low_target": 828.75,
-      "street_high_target": 2815.82,
-      "blended_fair_value": 1419.7,
-      "blended_upside": 5.59,
+      "dcf_fair_value": 868.44,
+      "dcf_upside": -35.41,
+      "street_mean_target": 1972.01,
+      "street_upside": 46.67,
+      "street_median_target": 2063.66,
+      "street_low_target": 829.02,
+      "street_high_target": 2816.72,
+      "blended_fair_value": 1420.22,
+      "blended_upside": 5.63,
       "verdict": "UNDERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -135,7 +135,7 @@
         ],
         "consensus_5y_growth_estimate": 0.1
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "AMD",
@@ -169,24 +169,24 @@
         ],
         "consensus_5y_growth_estimate": 0.1
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "XOM",
       "sector": "Energy",
       "company_name": "ExxonMobil Holdings Corporation",
-      "current_price": 160.04,
+      "current_price": 160.16,
       "shares_outstanding": 4079222444,
-      "market_cap": 652838764544,
+      "market_cap": 653328318464,
       "dcf_fair_value": 103.02,
-      "dcf_upside": -35.63,
+      "dcf_upside": -35.68,
       "street_mean_target": 183.57,
-      "street_upside": 14.7,
+      "street_upside": 14.61,
       "street_median_target": 182.0,
       "street_low_target": 162.0,
       "street_high_target": 213.0,
       "blended_fair_value": 143.29,
-      "blended_upside": -10.47,
+      "blended_upside": -10.53,
       "verdict": "OVERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -203,24 +203,24 @@
         ],
         "consensus_5y_growth_estimate": -0.0082
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "CVX",
       "sector": "Energy",
       "company_name": "Chevron Corporation",
-      "current_price": 209.91,
+      "current_price": 209.73,
       "shares_outstanding": 1951253686,
-      "market_cap": 409587646464,
+      "market_cap": 409236406272,
       "dcf_fair_value": 71.72,
-      "dcf_upside": -65.83,
+      "dcf_upside": -65.8,
       "street_mean_target": 241.52,
-      "street_upside": 15.06,
+      "street_upside": 15.16,
       "street_median_target": 241.0,
       "street_low_target": 202.0,
       "street_high_target": 272.0,
       "blended_fair_value": 156.62,
-      "blended_upside": -25.39,
+      "blended_upside": -25.32,
       "verdict": "OVERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -237,24 +237,24 @@
         ],
         "consensus_5y_growth_estimate": -0.0523
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "SHEL",
       "sector": "Energy",
       "company_name": "Shell PLC",
-      "current_price": 98.07,
+      "current_price": 98.05,
       "shares_outstanding": 2801092663,
-      "market_cap": 274703155200,
+      "market_cap": 274647138304,
       "dcf_fair_value": 71.93,
-      "dcf_upside": -26.66,
+      "dcf_upside": -26.64,
       "street_mean_target": 111.18,
-      "street_upside": 13.37,
+      "street_upside": 13.39,
       "street_median_target": 111.5,
       "street_low_target": 101.0,
       "street_high_target": 129.0,
       "blended_fair_value": 91.55,
-      "blended_upside": -6.64,
+      "blended_upside": -6.63,
       "verdict": "OVERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -271,24 +271,24 @@
         ],
         "consensus_5y_growth_estimate": -0.0795
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "BP",
       "sector": "Energy",
       "company_name": "BP p.l.c.",
-      "current_price": 43.54,
+      "current_price": 43.45,
       "shares_outstanding": 2575712600,
-      "market_cap": 112146522112,
+      "market_cap": 111914713088,
       "dcf_fair_value": 29.91,
-      "dcf_upside": -31.3,
+      "dcf_upside": -31.16,
       "street_mean_target": 54.94,
-      "street_upside": 26.19,
+      "street_upside": 26.45,
       "street_median_target": 55.5,
       "street_low_target": 39.0,
       "street_high_target": 72.95,
       "blended_fair_value": 42.43,
-      "blended_upside": -2.56,
+      "blended_upside": -2.35,
       "verdict": "OVERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -305,24 +305,24 @@
         ],
         "consensus_5y_growth_estimate": -0.065
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "COP",
       "sector": "Energy",
       "company_name": "ConocoPhillips",
-      "current_price": 136.36,
+      "current_price": 136.24,
       "shares_outstanding": 1182335057,
-      "market_cap": 161223213056,
+      "market_cap": 161081344000,
       "dcf_fair_value": 43.29,
-      "dcf_upside": -68.25,
+      "dcf_upside": -68.22,
       "street_mean_target": 154.31,
-      "street_upside": 13.16,
+      "street_upside": 13.26,
       "street_median_target": 151.0,
       "street_low_target": 122.0,
       "street_high_target": 185.0,
       "blended_fair_value": 98.8,
-      "blended_upside": -27.54,
+      "blended_upside": -27.48,
       "verdict": "OVERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -339,24 +339,24 @@
         ],
         "consensus_5y_growth_estimate": -0.0747
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "EQT",
       "sector": "Natural Gas",
       "company_name": "EQT Corporation",
-      "current_price": 48.77,
+      "current_price": 48.75,
       "shares_outstanding": 625549428,
-      "market_cap": 30508234752,
+      "market_cap": 30495535104,
       "dcf_fair_value": 131.56,
-      "dcf_upside": 169.76,
+      "dcf_upside": 169.88,
       "street_mean_target": 64.96,
-      "street_upside": 33.19,
+      "street_upside": 33.25,
       "street_median_target": 66.0,
       "street_low_target": 52.0,
       "street_high_target": 77.0,
       "blended_fair_value": 98.26,
-      "blended_upside": 101.48,
+      "blended_upside": 101.56,
       "verdict": "UNDERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -373,24 +373,24 @@
         ],
         "consensus_5y_growth_estimate": 0.1
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "WMB",
       "sector": "Natural Gas",
       "company_name": "Williams Companies, Inc. (The)",
-      "current_price": 74.86,
+      "current_price": 74.81,
       "shares_outstanding": 1250202516,
-      "market_cap": 93590159360,
+      "market_cap": 93527646208,
       "dcf_fair_value": 39.75,
-      "dcf_upside": -46.9,
+      "dcf_upside": -46.86,
       "street_mean_target": 87.33,
-      "street_upside": 16.66,
+      "street_upside": 16.74,
       "street_median_target": 87.0,
       "street_low_target": 75.0,
       "street_high_target": 104.0,
       "blended_fair_value": 63.54,
-      "blended_upside": -15.12,
+      "blended_upside": -15.06,
       "verdict": "OVERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -407,24 +407,24 @@
         ],
         "consensus_5y_growth_estimate": 0.1
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "KMI",
       "sector": "Natural Gas",
       "company_name": "Kinder Morgan, Inc.",
-      "current_price": 34.07,
+      "current_price": 34.06,
       "shares_outstanding": 2227715229,
-      "market_cap": 75890909184,
+      "market_cap": 75875983360,
       "dcf_fair_value": 11.71,
-      "dcf_upside": -65.63,
+      "dcf_upside": -65.62,
       "street_mean_target": 37.45,
-      "street_upside": 9.94,
+      "street_upside": 9.97,
       "street_median_target": 38.0,
       "street_low_target": 32.0,
       "street_high_target": 43.0,
       "blended_fair_value": 24.58,
-      "blended_upside": -27.84,
+      "blended_upside": -27.83,
       "verdict": "OVERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -441,24 +441,24 @@
         ],
         "consensus_5y_growth_estimate": 0.0099
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "LNG",
       "sector": "Natural Gas",
       "company_name": "Cheniere Energy, Inc.",
-      "current_price": 314.17,
+      "current_price": 314.6,
       "shares_outstanding": 204203914,
-      "market_cap": 64153726976,
+      "market_cap": 64242552832,
       "dcf_fair_value": 144.75,
-      "dcf_upside": -53.93,
+      "dcf_upside": -53.99,
       "street_mean_target": 344.3,
-      "street_upside": 9.59,
+      "street_upside": 9.44,
       "street_median_target": 350.0,
       "street_low_target": 275.0,
       "street_high_target": 375.0,
       "blended_fair_value": 244.52,
-      "blended_upside": -22.17,
+      "blended_upside": -22.27,
       "verdict": "OVERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -475,24 +475,24 @@
         ],
         "consensus_5y_growth_estimate": -0.0099
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "OKE",
       "sector": "Natural Gas",
       "company_name": "ONEOK, Inc.",
-      "current_price": 94.98,
+      "current_price": 94.9,
       "shares_outstanding": 630450437,
-      "market_cap": 59880185856,
+      "market_cap": 59829747712,
       "dcf_fair_value": 12.71,
-      "dcf_upside": -86.61,
+      "dcf_upside": -86.6,
       "street_mean_target": 101.62,
-      "street_upside": 6.99,
+      "street_upside": 7.08,
       "street_median_target": 100.0,
       "street_low_target": 93.0,
       "street_high_target": 115.0,
       "blended_fair_value": 57.17,
-      "blended_upside": -39.81,
+      "blended_upside": -39.76,
       "verdict": "OVERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -509,24 +509,24 @@
         ],
         "consensus_5y_growth_estimate": -0.0367
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "LMT",
       "sector": "Defense & Military",
       "company_name": "Lockheed Martin Corporation",
-      "current_price": 624.91,
+      "current_price": 624.79,
       "shares_outstanding": 231004640,
-      "market_cap": 144357097472,
+      "market_cap": 144329392128,
       "dcf_fair_value": 1059.62,
-      "dcf_upside": 69.56,
+      "dcf_upside": 69.6,
       "street_mean_target": 665.25,
-      "street_upside": 6.46,
+      "street_upside": 6.48,
       "street_median_target": 674.0,
       "street_low_target": 498.0,
       "street_high_target": 765.0,
       "blended_fair_value": 862.43,
-      "blended_upside": 38.01,
+      "blended_upside": 38.04,
       "verdict": "UNDERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -543,24 +543,24 @@
         ],
         "consensus_5y_growth_estimate": 0.0725
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "RTX",
       "sector": "Defense & Military",
       "company_name": "RTX Corporation",
-      "current_price": 211.16,
+      "current_price": 211.38,
       "shares_outstanding": 1349440548,
-      "market_cap": 284947873792,
+      "market_cap": 285244751872,
       "dcf_fair_value": 168.43,
-      "dcf_upside": -20.24,
+      "dcf_upside": -20.32,
       "street_mean_target": 227.83,
-      "street_upside": 7.9,
+      "street_upside": 7.78,
       "street_median_target": 233.0,
       "street_low_target": 200.0,
       "street_high_target": 250.0,
       "blended_fair_value": 198.13,
-      "blended_upside": -6.17,
+      "blended_upside": -6.27,
       "verdict": "OVERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -577,24 +577,24 @@
         ],
         "consensus_5y_growth_estimate": 0.0787
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "NOC",
       "sector": "Defense & Military",
       "company_name": "Northrop Grumman Corporation",
-      "current_price": 580.5,
+      "current_price": 582.24,
       "shares_outstanding": 142064489,
-      "market_cap": 82469150720,
+      "market_cap": 82715631616,
       "dcf_fair_value": 699.3,
-      "dcf_upside": 20.46,
+      "dcf_upside": 20.1,
       "street_mean_target": 632.92,
-      "street_upside": 9.03,
+      "street_upside": 8.7,
       "street_median_target": 630.0,
       "street_low_target": 430.0,
       "street_high_target": 815.0,
       "blended_fair_value": 666.11,
-      "blended_upside": 14.75,
+      "blended_upside": 14.4,
       "verdict": "UNDERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -611,24 +611,24 @@
         ],
         "consensus_5y_growth_estimate": 0.0656
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "GD",
       "sector": "Defense & Military",
       "company_name": "General Dynamics Corporation",
-      "current_price": 380.39,
+      "current_price": 381.32,
       "shares_outstanding": 270223709,
-      "market_cap": 102790397952,
+      "market_cap": 103041703936,
       "dcf_fair_value": 523.6,
-      "dcf_upside": 37.65,
+      "dcf_upside": 37.31,
       "street_mean_target": 413.24,
-      "street_upside": 8.63,
+      "street_upside": 8.37,
       "street_median_target": 415.5,
       "street_low_target": 320.0,
       "street_high_target": 457.0,
       "blended_fair_value": 468.42,
-      "blended_upside": 23.14,
+      "blended_upside": 22.84,
       "verdict": "UNDERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -645,24 +645,24 @@
         ],
         "consensus_5y_growth_estimate": 0.0533
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "LHX",
       "sector": "Defense & Military",
       "company_name": "L3Harris Technologies, Inc.",
-      "current_price": 274.57,
+      "current_price": 274.75,
       "shares_outstanding": 186200733,
-      "market_cap": 51126071296,
+      "market_cap": 51158650880,
       "dcf_fair_value": 455.79,
-      "dcf_upside": 66.0,
+      "dcf_upside": 65.89,
       "street_mean_target": 323.24,
-      "street_upside": 17.72,
+      "street_upside": 17.65,
       "street_median_target": 325.0,
       "street_low_target": 252.0,
       "street_high_target": 393.0,
       "blended_fair_value": 389.51,
-      "blended_upside": 41.86,
+      "blended_upside": 41.77,
       "verdict": "UNDERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -679,7 +679,7 @@
         ],
         "consensus_5y_growth_estimate": 0.0677
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "AAPL",
@@ -713,45 +713,45 @@
         ],
         "consensus_5y_growth_estimate": 0.0807
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "JPM",
       "sector": "Blue Chips",
       "company_name": "JP Morgan Chase & Co.",
-      "current_price": 311.7,
+      "current_price": 311.5,
       "shares_outstanding": 2655609509,
-      "market_cap": 827753562112,
+      "market_cap": 827222392832,
       "dcf_fair_value": null,
       "dcf_upside": null,
       "street_mean_target": 369.96,
-      "street_upside": 18.69,
+      "street_upside": 18.77,
       "street_median_target": 371.0,
       "street_low_target": 312.0,
       "street_high_target": 425.0,
       "blended_fair_value": 369.96,
-      "blended_upside": 18.69,
+      "blended_upside": 18.77,
       "verdict": "N/A \u2014 financial (Street only)",
       "data_warning": null,
       "assumptions": null,
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "PG",
       "sector": "Blue Chips",
       "company_name": "Procter & Gamble Company (The)",
-      "current_price": 175.98,
+      "current_price": 176.49,
       "shares_outstanding": 2317783143,
-      "market_cap": 407883448320,
+      "market_cap": 409065553920,
       "dcf_fair_value": 167.73,
-      "dcf_upside": -4.69,
+      "dcf_upside": -4.96,
       "street_mean_target": 181.39,
-      "street_upside": 3.07,
+      "street_upside": 2.78,
       "street_median_target": 186.0,
       "street_low_target": 151.0,
       "street_high_target": 205.0,
       "blended_fair_value": 174.56,
-      "blended_upside": -0.81,
+      "blended_upside": -1.09,
       "verdict": "OVERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -768,24 +768,24 @@
         ],
         "consensus_5y_growth_estimate": 0.032
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "KO",
       "sector": "Blue Chips",
       "company_name": "Coca-Cola Company (The)",
-      "current_price": 94.14,
+      "current_price": 94.07,
       "shares_outstanding": 4301902335,
-      "market_cap": 405002584064,
+      "market_cap": 404679950336,
       "dcf_fair_value": 5.86,
       "dcf_upside": -93.77,
       "street_mean_target": 101.04,
-      "street_upside": 7.32,
+      "street_upside": 7.41,
       "street_median_target": 100.0,
       "street_low_target": 88.0,
       "street_high_target": 112.0,
       "blended_fair_value": 53.45,
-      "blended_upside": -43.23,
+      "blended_upside": -43.18,
       "verdict": "OVERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -802,7 +802,7 @@
         ],
         "consensus_5y_growth_estimate": -0.0335
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "WMT",
@@ -836,24 +836,24 @@
         ],
         "consensus_5y_growth_estimate": 0.0414
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "LLY",
       "sector": "Major Pharma",
       "company_name": "Eli Lilly and Company",
-      "current_price": 1347.06,
+      "current_price": 1349.81,
       "shares_outstanding": 890745031,
-      "market_cap": 1199887089664,
+      "market_cap": 1202336563200,
       "dcf_fair_value": 118.84,
-      "dcf_upside": -91.18,
+      "dcf_upside": -91.2,
       "street_mean_target": 1531.43,
-      "street_upside": 13.69,
+      "street_upside": 13.45,
       "street_median_target": 1600.0,
       "street_low_target": 960.0,
       "street_high_target": 1795.0,
       "blended_fair_value": 825.13,
-      "blended_upside": -38.75,
+      "blended_upside": -38.87,
       "verdict": "OVERVALUED",
       "data_warning": "1 of last 3 yrs negative FCF \u2014 use caution.",
       "assumptions": {
@@ -870,24 +870,24 @@
         ],
         "consensus_5y_growth_estimate": 0.1
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "JNJ",
       "sector": "Major Pharma",
       "company_name": "Johnson & Johnson",
-      "current_price": 257.6,
+      "current_price": 257.76,
       "shares_outstanding": 2407310266,
-      "market_cap": 620123127808,
+      "market_cap": 620508348416,
       "dcf_fair_value": 293.75,
-      "dcf_upside": 14.04,
+      "dcf_upside": 13.96,
       "street_mean_target": 285.76,
-      "street_upside": 10.93,
+      "street_upside": 10.86,
       "street_median_target": 293.5,
       "street_low_target": 220.0,
       "street_high_target": 320.0,
       "blended_fair_value": 289.76,
-      "blended_upside": 12.48,
+      "blended_upside": 12.41,
       "verdict": "UNDERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -904,24 +904,24 @@
         ],
         "consensus_5y_growth_estimate": 0.0572
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "ABBV",
       "sector": "Major Pharma",
       "company_name": "AbbVie Inc.",
-      "current_price": 292.66,
+      "current_price": 292.62,
       "shares_outstanding": 1767616306,
-      "market_cap": 517310578688,
+      "market_cap": 517239865344,
       "dcf_fair_value": 454.99,
-      "dcf_upside": 55.47,
+      "dcf_upside": 55.49,
       "street_mean_target": 318.64,
-      "street_upside": 8.88,
+      "street_upside": 8.89,
       "street_median_target": 325.0,
       "street_low_target": 237.0,
       "street_high_target": 350.0,
       "blended_fair_value": 386.82,
-      "blended_upside": 32.17,
+      "blended_upside": 32.19,
       "verdict": "UNDERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -938,24 +938,24 @@
         ],
         "consensus_5y_growth_estimate": 0.0925
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "MRK",
       "sector": "Major Pharma",
       "company_name": "Merck & Company, Inc.",
-      "current_price": 138.84,
+      "current_price": 138.86,
       "shares_outstanding": 2465245688,
-      "market_cap": 342287056896,
+      "market_cap": 342324019200,
       "dcf_fair_value": 130.62,
-      "dcf_upside": -5.92,
+      "dcf_upside": -5.93,
       "street_mean_target": 161.38,
-      "street_upside": 16.23,
+      "street_upside": 16.22,
       "street_median_target": 165.0,
       "street_low_target": 105.0,
       "street_high_target": 186.0,
       "blended_fair_value": 146.0,
-      "blended_upside": 5.16,
+      "blended_upside": 5.15,
       "verdict": "UNDERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -972,24 +972,24 @@
         ],
         "consensus_5y_growth_estimate": 0.0296
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "PFE",
       "sector": "Major Pharma",
       "company_name": "Pfizer, Inc.",
-      "current_price": 26.73,
+      "current_price": 26.71,
       "shares_outstanding": 5699853733,
-      "market_cap": 152328601600,
+      "market_cap": 152243093504,
       "dcf_fair_value": 1.8,
       "dcf_upside": -93.27,
       "street_mean_target": 29.68,
-      "street_upside": 11.07,
+      "street_upside": 11.13,
       "street_median_target": 29.5,
       "street_low_target": 23.0,
       "street_high_target": 37.0,
       "blended_fair_value": 15.74,
-      "blended_upside": -41.1,
+      "blended_upside": -41.07,
       "verdict": "OVERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -1006,112 +1006,112 @@
         ],
         "consensus_5y_growth_estimate": -0.0489
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "BRK-B",
       "sector": "Insurance",
       "company_name": "Berkshire Hathaway Inc. New",
-      "current_price": 587.46,
+      "current_price": 587.84,
       "shares_outstanding": 1403805594,
-      "market_cap": 1248067977216,
+      "market_cap": 1248877477888,
       "dcf_fair_value": null,
       "dcf_upside": null,
       "street_mean_target": 564.67,
-      "street_upside": -3.88,
+      "street_upside": -3.94,
       "street_median_target": 556.0,
       "street_low_target": 510.0,
       "street_high_target": 628.0,
       "blended_fair_value": 564.67,
-      "blended_upside": -3.88,
+      "blended_upside": -3.94,
       "verdict": "N/A \u2014 financial (Street only)",
       "data_warning": null,
       "assumptions": null,
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "PGR",
       "sector": "Insurance",
       "company_name": "Progressive Corporation (The)",
-      "current_price": 230.01,
+      "current_price": 230.46,
       "shares_outstanding": 577300000,
-      "market_cap": 132784758784,
+      "market_cap": 133044551680,
       "dcf_fair_value": null,
       "dcf_upside": null,
       "street_mean_target": 233.67,
-      "street_upside": 1.59,
+      "street_upside": 1.39,
       "street_median_target": 236.0,
       "street_low_target": 193.0,
       "street_high_target": 265.0,
       "blended_fair_value": 233.67,
-      "blended_upside": 1.59,
+      "blended_upside": 1.39,
       "verdict": "N/A \u2014 financial (Street only)",
       "data_warning": null,
       "assumptions": null,
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "CB",
       "sector": "Insurance",
       "company_name": "Chubb Limited",
-      "current_price": 362.43,
+      "current_price": 362.98,
       "shares_outstanding": 382079222,
-      "market_cap": 138475061248,
+      "market_cap": 138687119360,
       "dcf_fair_value": null,
       "dcf_upside": null,
       "street_mean_target": 378.04,
-      "street_upside": 4.31,
+      "street_upside": 4.15,
       "street_median_target": 380.0,
       "street_low_target": 314.0,
       "street_high_target": 438.0,
       "blended_fair_value": 378.04,
-      "blended_upside": 4.31,
+      "blended_upside": 4.15,
       "verdict": "N/A \u2014 financial (Street only)",
       "data_warning": null,
       "assumptions": null,
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "TRV",
       "sector": "Insurance",
       "company_name": "The Travelers Companies, Inc.",
-      "current_price": 385.61,
+      "current_price": 385.98,
       "shares_outstanding": 204946347,
-      "market_cap": 79029362688,
+      "market_cap": 79105196032,
       "dcf_fair_value": null,
       "dcf_upside": null,
       "street_mean_target": 377.58,
-      "street_upside": -2.08,
+      "street_upside": -2.18,
       "street_median_target": 379.5,
       "street_low_target": 262.0,
       "street_high_target": 460.0,
       "blended_fair_value": 377.58,
-      "blended_upside": -2.08,
+      "blended_upside": -2.18,
       "verdict": "N/A \u2014 financial (Street only)",
       "data_warning": null,
       "assumptions": null,
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "ALL",
       "sector": "Insurance",
       "company_name": "Allstate Corporation (The)",
-      "current_price": 264.19,
+      "current_price": 264.27,
       "shares_outstanding": 247449496,
-      "market_cap": 65373683712,
+      "market_cap": 65393479680,
       "dcf_fair_value": null,
       "dcf_upside": null,
       "street_mean_target": 278.73,
-      "street_upside": 5.5,
+      "street_upside": 5.47,
       "street_median_target": 284.5,
       "street_low_target": 191.0,
       "street_high_target": 370.0,
       "blended_fair_value": 278.73,
-      "blended_upside": 5.5,
+      "blended_upside": 5.47,
       "verdict": "N/A \u2014 financial (Street only)",
       "data_warning": null,
       "assumptions": null,
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "META",
@@ -1120,15 +1120,15 @@
       "current_price": 736.89,
       "shares_outstanding": 2214472367,
       "market_cap": 1883668611072,
-      "dcf_fair_value": 701.83,
-      "dcf_upside": -4.76,
+      "dcf_fair_value": 702.0,
+      "dcf_upside": -4.73,
       "street_mean_target": 840.88,
       "street_upside": 14.11,
       "street_median_target": 850.0,
       "street_low_target": 685.0,
       "street_high_target": 1050.0,
-      "blended_fair_value": 771.36,
-      "blended_upside": 4.68,
+      "blended_fair_value": 771.44,
+      "blended_upside": 4.69,
       "verdict": "UNDERVALUED",
       "data_warning": null,
       "assumptions": {
@@ -1137,15 +1137,15 @@
         "terminal_growth_rate": 0.04,
         "fcf_margin": 0.2787,
         "growth_path": [
-          0.2784,
-          0.2199,
-          0.1799,
-          0.14,
+          0.2781,
+          0.2202,
+          0.1801,
+          0.1401,
           0.1
         ],
         "consensus_5y_growth_estimate": 0.1
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "MSFT",
@@ -1179,7 +1179,7 @@
         ],
         "consensus_5y_growth_estimate": 0.1
       },
-      "as_of": "2026-12-24 18:33"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "GOOGL",
@@ -1213,7 +1213,7 @@
         ],
         "consensus_5y_growth_estimate": 0.1
       },
-      "as_of": "2026-12-24 18:34"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "TSLA",
@@ -1247,7 +1247,7 @@
         ],
         "consensus_5y_growth_estimate": 0.1
       },
-      "as_of": "2026-12-24 18:34"
+      "as_of": "2026-12-25 18:34"
     },
     {
       "symbol": "NFLX",
@@ -1281,91 +1281,91 @@
         ],
         "consensus_5y_growth_estimate": 0.1
       },
-      "as_of": "2026-12-24 18:34"
+      "as_of": "2026-12-25 18:35"
     },
     {
       "symbol": "GS",
       "sector": "Banks / Financials",
       "company_name": "Goldman Sachs Group, Inc. (The)",
-      "current_price": 819.89,
+      "current_price": 819.19,
       "shares_outstanding": 288434583,
-      "market_cap": 236484640768,
+      "market_cap": 236282740736,
       "dcf_fair_value": null,
       "dcf_upside": null,
       "street_mean_target": 1010.52,
-      "street_upside": 23.25,
+      "street_upside": 23.36,
       "street_median_target": 1000.0,
       "street_low_target": 730.0,
       "street_high_target": 1250.0,
       "blended_fair_value": 1010.52,
-      "blended_upside": 23.25,
+      "blended_upside": 23.36,
       "verdict": "N/A \u2014 financial (Street only)",
       "data_warning": null,
       "assumptions": null,
-      "as_of": "2026-12-24 18:34"
+      "as_of": "2026-12-25 18:35"
     },
     {
       "symbol": "BAC",
       "sector": "Banks / Financials",
       "company_name": "Bank of America Corporation",
-      "current_price": 47.41,
+      "current_price": 47.45,
       "shares_outstanding": 6900209006,
-      "market_cap": 327104397312,
+      "market_cap": 327414939648,
       "dcf_fair_value": null,
       "dcf_upside": null,
       "street_mean_target": 61.2,
-      "street_upside": 29.09,
+      "street_upside": 28.97,
       "street_median_target": 60.0,
       "street_low_target": 54.0,
       "street_high_target": 71.0,
       "blended_fair_value": 61.2,
-      "blended_upside": 29.09,
+      "blended_upside": 28.97,
       "verdict": "N/A \u2014 financial (Street only)",
       "data_warning": null,
       "assumptions": null,
-      "as_of": "2026-12-24 18:34"
+      "as_of": "2026-12-25 18:35"
     },
     {
       "symbol": "WFC",
       "sector": "Banks / Financials",
       "company_name": "Wells Fargo & Company",
-      "current_price": 79.75,
+      "current_price": 79.84,
       "shares_outstanding": 3001850317,
-      "market_cap": 239412559872,
+      "market_cap": 239667724288,
       "dcf_fair_value": null,
       "dcf_upside": null,
       "street_mean_target": 96.96,
-      "street_upside": 21.57,
+      "street_upside": 21.44,
       "street_median_target": 95.5,
       "street_low_target": 79.0,
       "street_high_target": 108.0,
       "blended_fair_value": 96.96,
-      "blended_upside": 21.57,
+      "blended_upside": 21.44,
       "verdict": "N/A \u2014 financial (Street only)",
       "data_warning": null,
       "assumptions": null,
-      "as_of": "2026-12-24 18:34"
+      "as_of": "2026-12-25 18:35"
     },
     {
       "symbol": "MS",
       "sector": "Banks / Financials",
       "company_name": "Morgan Stanley",
-      "current_price": 168.78,
+      "current_price": 168.66,
       "shares_outstanding": 1563043865,
-      "market_cap": 263810531328,
+      "market_cap": 263622983680,
       "dcf_fair_value": null,
       "dcf_upside": null,
       "street_mean_target": 208.91,
-      "street_upside": 23.78,
+      "street_upside": 23.86,
       "street_median_target": 202.0,
       "street_low_target": 185.0,
       "street_high_target": 262.0,
       "blended_fair_value": 208.91,
-      "blended_upside": 23.78,
+      "blended_upside": 23.86,
       "verdict": "N/A \u2014 financial (Street only)",
       "data_warning": null,
       "assumptions": null,
-      "as_of": "2026-12-24 18:34"
+      "as_of": "2026-12-25 18:35"
     },
     {
       "symbol": "LPLA",
@@ -1386,7 +1386,7 @@
       "verdict": "N/A \u2014 financial (Street only)",
       "data_warning": null,
       "assumptions": null,
-      "as_of": "2026-12-24 18:34"
+      "as_of": "2026-12-25 18:35"
     }
   ]
 }
